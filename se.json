@@ -1,7 +1,6 @@
 {
   "ver": 1.0,
   "se": {
-    
     "26": { "url": "https://YYMist.github.io/tenhou-se-LTY/pon.wav" },
     "28": { "url": "https://YYMist.github.io/tenhou-se-LTY/kan.wav" },
     "30": { "url": "https://YYMist.github.io/tenhou-se-LTY/chii.wav" },
@@ -9,6 +8,6 @@
     "34": { "url": "https://YYMist.github.io/tenhou-se-LTY/ron.wav" },
     "36": { "url": "https://YYMist.github.io/tenhou-se-LTY/[Happy]tsumo.wav" },
     "40": { "url": "https://YYMist.github.io/tenhou-se-LTY/[Happy]Yoroshiku-onegai-shimasu.wav" },
-    "41": { "url": "https://YYMist.github.io/tenhou-se-LTY/[Happy]Yoroshiku-onegai-shimasu.wav" },
+    "41": { "url": "https://YYMist.github.io/tenhou-se-LTY/[Happy]Yoroshiku-onegai-shimasu.wav" }
   }
 }
