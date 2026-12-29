@@ -1,0 +1,11 @@
+{
+  "ver": 1.0,
+  "se": {
+    "26": { "url": "https://YYMist.github.io/tenhou-se-LTY/pon.mp3" },
+    "28": { "url": "https://YYMist.github.io/tenhou-se-LTY/kan.mp3" },
+    "30": { "url": "https://YYMist.github.io/tenhou-se-LTY/chii.mp3" },
+    "32": { "url": "https://YYMist.github.io/tenhou-se-LTY/riichi.mp3" },
+    "34": { "url": "https://YYMist.github.io/tenhou-se-LTY/ron.mp3" },
+    "36": { "url": "https://YYMist.github.io/tenhou-se-LTY/tsumo.mp3" }
+  }
+}
