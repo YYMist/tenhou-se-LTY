@@ -1,8 +1,6 @@
 {
-  "_comment": "洛天依 + 宮永咲 + 雀魂鳴牌提示音",
-},
-{
   "ver": 1.0,
+  "_comment": "洛天依 + 宮永咲 + 雀魂鳴牌提示音",
   "se": {
     "1": { "url": "https://YYMist.github.io/tenhou-se-LTY/[Happy]Yoroshiku-onegai-shimasu.wav" },
     "8": {"url": "https://chen310.github.io/tenhou-se/audio/btn_appear.mp3"},
