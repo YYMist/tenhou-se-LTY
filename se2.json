@@ -1,0 +1,23 @@
+// 洛天依 + 宮永咲
+// 雀魂鳴牌提示音
+
+{
+  "ver": 1.0,
+  "se": {
+    "1": { "url": "https://YYMist.github.io/tenhou-se-LTY/[Happy]Yoroshiku-onegai-shimasu.wav" },
+    "8": {"url": "https://chen310.github.io/tenhou-se/audio/btn_appear.mp3"},
+    "25": { "url": "https://chen310.github.io/tenhou-se/character/gongyongxiao/act_pon.mp3" },
+    "26": { "url": "https://YYMist.github.io/tenhou-se-LTY/pon.wav" },
+    "27": {"url": "https://chen310.github.io/tenhou-se/character/gongyongxiao/act_kan.mp3"},
+    "28": { "url": "https://YYMist.github.io/tenhou-se-LTY/kan.wav" },
+    "29": {"url": "https://chen310.github.io/tenhou-se/character/gongyongxiao/act_chi.mp3"},
+    "30": { "url": "https://YYMist.github.io/tenhou-se-LTY/chii.wav" },
+    "31": {"url": "https://chen310.github.io/tenhou-se/character/gongyongxiao/act_rich.mp3"},
+    "32": { "url": "https://YYMist.github.io/tenhou-se-LTY/riichi.wav" },
+    "33": {"url": "https://chen310.github.io/tenhou-se/character/gongyongxiao/act_ron.mp3"},
+    "34": { "url": "https://YYMist.github.io/tenhou-se-LTY/ron.wav" },
+    "35": {"url": "https://chen310.github.io/tenhou-se/character/gongyongxiao/act_tumo.mp3"},
+    "36": { "url": "https://YYMist.github.io/tenhou-se-LTY/[Happy]tsumo.wav" },
+    "40": { "url": "https://YYMist.github.io/tenhou-se-LTY/[Happy]Yoroshiku-onegai-shimasu.wav" }
+  }
+}
